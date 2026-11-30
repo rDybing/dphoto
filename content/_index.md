@@ -1,6 +1,6 @@
 ---
-description: Updated November 3rd - Added to fauna
-#lastmod: 2026-09-30
+description: Updated December 1st - Added November
+#lastmod: 2026-12-01
 title: Photos from my walkabouts
 #featured_image: martin-martz-wRuhOOaG-Z4-unsplash.jpg # default: first image in this directory
 # featured_image on the home page is used for OpenGraph cards, etc.
