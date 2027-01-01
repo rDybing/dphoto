@@ -1,7 +1,7 @@
 baseURL = 'https://dybing.photo/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'dybing.photo'
-copyright = '2024-2026 (c) Roy Dybing'
+copyright = '2024-2027 (c) Roy Dybing'
 
 [module]
   [module.hugoVersion]

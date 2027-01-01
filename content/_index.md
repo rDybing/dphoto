@@ -1,5 +1,5 @@
 ---
-description: Updated December 1st - Added November
+description: Updated January 1st - Added December
 #lastmod: 2026-12-01
 title: Photos from my walkabouts
 #featured_image: martin-martz-wRuhOOaG-Z4-unsplash.jpg # default: first image in this directory
